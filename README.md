@@ -64,3 +64,13 @@ Location: Mansehra, Pakistan
 ---
 
 Thanks for visiting my profile!
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ADNAN-ENGINEER786&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ADNAN-ENGINEER786&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ADNAN-ENGINEER786&theme=tokyonight&hide_border=true" width="70%" />
+</p>
