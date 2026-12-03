@@ -59,10 +59,7 @@ Become a world-class AI Engineer and contribute to Open Source AI projects.
 
 <h2 align="center">📊 GITHUB ANALYTICS</h2>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hassan-nawaz-ai&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hassan-nawaz-ai&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" width="48%" />
-</p>
+
 
 <h3 align="center">🔥 DAILY GITHUB STREAK</h3>
 
@@ -99,11 +96,11 @@ Become a world-class AI Engineer and contribute to Open Source AI projects.
   <img src="https://komarev.com/ghpvc/?username=hassan-nawaz-ai&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
 </p>
 
-<h3 align="center">⭐ Thanks for visiting my GitHub profile!</h3>
 
 <p align="center">
   <i>Build • Learn • Innovate</i>
 </p>
 <p align="center">
-  <i>Consistency is the key to becoming a better AI Engineer! 🚀</i>
+  <i>Consistency is the key to becoming a better AI Engineer!</i>
 </p>
+<h3 align="center">⭐ Thanks for visiting my GitHub profile!</h3>
