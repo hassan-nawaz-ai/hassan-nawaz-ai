@@ -61,23 +61,23 @@ GitHub: https://github.com/hassan-nawaz-ai
 
 Location: Mansehra, Pakistan
 
----
-
-Thanks for visiting my profile!
-**
 
 
 <h2 align="center">📊 GITHUB ANALYTICS</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hassan-nawaz-ai&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hassan-nawaz-ai&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ADNAN-ENGINEER786&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ADNAN-ENGINEER786&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" width="48%" />
 </p>
 
 <h3 align="center">🔥 DAILY GITHUB STREAK</h3>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=hassan-nawaz-ai&theme=tokyonight&hide_border=true&date_format=M%20j%2C%20Y" width="70%" />
+  <img src="https://streak-stats.demolab.com?user=ADNAN-ENGINEER786&theme=tokyonight&hide_border=true&date_format=M%20j%2C%20Y&cache=86400" width="70%" />
+</p>
+
+<p align="center">
+  <i>
 </p>
 
 <h2 align="center">📅 GITHUB JOURNEY</h2>
