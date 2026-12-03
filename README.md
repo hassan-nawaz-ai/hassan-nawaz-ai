@@ -57,18 +57,22 @@ Become a world-class AI Engineer and contribute to Open Source AI projects.
 
 
 
-\<h2 align="center">📊 GITHUB ANALYTICS\</h2>
+<h2 align="center">📊 GITHUB ANALYTICS</h2>
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=hassan-nawaz-ai&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=hassan-nawaz-ai\&show_icons=true\&theme=tokyonight\&hide_border=true)" width="48%" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=hassan-nawaz-ai&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=hassan-nawaz-ai\&layout=compact\&theme=tokyonight\&hide_border=true)" width="48%" /> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=hassan-nawaz-ai&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hassan-nawaz-ai&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" width="48%" />
+</p>
 
-\<h3 align="center">🔥 DAILY GITHUB STREAK\</h3>
+<h3 align="center">🔥 DAILY GITHUB STREAK</h3>
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com/?user=hassan-nawaz-ai&theme=tokyonight&hide_border=true&date_format=M%20j%2C%20Y](https://streak-stats.demolab.com/?user=hassan-nawaz-ai\&theme=tokyonight\&hide_border=true\&date_format=M%20j%2C%20Y)" width="70%" /> \</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=hassan-nawaz-ai&theme=tokyonight&hide_border=true&date_format=M%20j%2C%20Y&starting_year=2026" width="70%" />
+</p>
 
-\<p align="center">
-&#x20; \<i>🚀 Automatically updated GitHub activity and contribution streak\</i>
-\</p>
-
+<p align="center">
+  <i>🚀 Automatically updated GitHub activity and contribution streak</i>
+</p>
 <h2 align="center">📅 GITHUB JOURNEY</h2>
 
 <p align="center">
