@@ -66,11 +66,21 @@ Location: Mansehra, Pakistan
 Thanks for visiting my profile!
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ADNAN-ENGINEER786&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ADNAN-ENGINEER786&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=hassan-nawaz-ai&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=hassan-nawaz-ai\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" height="180" />
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=hassan-nawaz-ai&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=hassan-nawaz-ai\&layout=compact\&theme=tokyonight\&hide_border=true)" height="180" />
+\</p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ADNAN-ENGINEER786&theme=tokyonight&hide_border=true" width="70%" />
-</p>
+## 🔥 GitHub Contribution Streak
+
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=hassan-nawaz-ai&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=hassan-nawaz-ai\&theme=tokyonight\&hide_border=true)" />
+\</p>
+
+## 🏆 GitHub Trophies
+
+\<p align="center">   \<img src="[https://github-profile-trophy.vercel.app/?username=hassan-nawaz-ai&theme=tokyonight&no-frame=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=hassan-nawaz-ai\&theme=tokyonight\&no-frame=true\&row=1\&column=6)" /> \</p>
+
+## 📈 Contribution Activity
+
+\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=hassan-nawaz-ai&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=hassan-nawaz-ai\&theme=tokyo-night\&hide_border=true)" width="100%" /> \</p>
