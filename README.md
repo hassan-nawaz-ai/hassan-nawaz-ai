@@ -64,23 +64,49 @@ Location: Mansehra, Pakistan
 ---
 
 Thanks for visiting my profile!
-## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=hassan-nawaz-ai&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=hassan-nawaz-ai\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" height="180" />
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=hassan-nawaz-ai&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=hassan-nawaz-ai\&layout=compact\&theme=tokyonight\&hide_border=true)" height="180" />
-\</p>
+name: Advanced GitHub Statistics
 
-## 🔥 GitHub Contribution Streak
+# WHEN SHOULD THE WORKFLOW RUN?
+on:
+  # Automatically run every day at midnight UTC
+  schedule:
+    - cron: "0 0 * * *"
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=hassan-nawaz-ai&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=hassan-nawaz-ai\&theme=tokyonight\&hide_border=true)" />
-\</p>
+  # Also allow manual execution
+  workflow_dispatch:
 
-## 🏆 GitHub Trophies
+# PERMISSION TO SAVE GENERATED FILES
+permissions:
+  contents: write
 
-\<p align="center">   \<img src="[https://github-profile-trophy.vercel.app/?username=hassan-nawaz-ai&theme=tokyonight&no-frame=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=hassan-nawaz-ai\&theme=tokyonight\&no-frame=true\&row=1\&column=6)" /> \</p>
+jobs:
+  generate:
+    runs-on: ubuntu-latest
 
-## 📈 Contribution Activity
+    steps:
+      # STEP 1: Open your repository
+      - name: Checkout Repository
+        uses: actions/checkout@v7
 
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=hassan-nawaz-ai&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=hassan-nawaz-ai\&theme=tokyo-night\&hide_border=true)" width="100%" /> \</p>
+      # STEP 2: Generate statistics
+      - name: Generate GitHub Profile Cards
+        uses: seijikohara/profile-cards-action@v0
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+
+          # Your GitHub username
+          username: hassan-nawaz-ai
+
+          # Statistics to generate
+          cards: overview,lifetime,contributions,composition,rhythm,languages
+
+          # Save images inside assets folder
+          output-dir: assets
+
+          # Generate both themes
+          themes: light,dark
+
+          # Save generated images to GitHub
+          commit: true
+
