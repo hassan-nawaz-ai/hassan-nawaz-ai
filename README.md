@@ -44,6 +44,8 @@ Become a world-class AI Engineer and contribute to Open Source AI projects.
 - NumPy
 - Pandas
 - Scikit-learn
+- Matlab
+
 
 ---
 
