@@ -65,34 +65,54 @@ Location: Mansehra, Pakistan
 
 Thanks for visiting my profile!
 **
-<!-- HASSAN NAWAZ AI - GITHUB ANALYTICS -->
 
-<h2 align="center">📊 GitHub Analytics</h2>
+<h2 align="center">📊 GITHUB ANALYTICS</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hassan-nawaz-ai&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hassan-nawaz-ai&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api?username=hassan-nawaz-ai&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hassan-nawaz-ai&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" width="48%" />
 </p>
 
-<h2 align="center">🔥 Contribution Streak</h2>
+<h3 align="center">🔥 DAILY GITHUB STREAK</h3>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=hassan-nawaz-ai&theme=tokyonight&hide_border=true" width="75%" />
+  <img src="https://streak-stats.demolab.com?user=hassan-nawaz-ai&theme=tokyonight&hide_border=true&date_format=M%20j%2C%20Y&cache=86400" width="70%" />
 </p>
 
-<h2 align="center">📈 Contribution Activity</h2>
+<h2 align="center">📅 GitHub Journey</h2>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hassan-nawaz-ai&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-</p>
-
-<h2 align="center">🚀 AI Developer Journey</h2>
-
-<p align="center">
-  <b>Building • Learning • Innovating with Artificial Intelligence</b>
+  <img src="https://img.shields.io/badge/GitHub_Member-2026-1f6feb?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
 <p align="center">
-  <b>Hassan Nawaz | AI Engineer</b>
+  <b>My journey in Artificial Intelligence, Machine Learning & Generative AI 🚀</b>
 </p>
 
+<h2 align="center">🌐 Connect With Me</h2>
+
+<p align="center">
+  <a href="https://github.com/hassan-nawaz-ai">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="mailto:hassannawaz.ai36@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/hassan-nawaz-35b083422/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
+
+<h2 align="center">📈 Profile Visitors</h2>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=hassan-nawaz-ai&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
+</p>
+
+<h3 align="center">
+  ⭐ Thanks for visiting my GitHub profile!
+</h3>
+
+<p align="center">
+  <i>Build • Learn • Innovate</i>
+</p>
