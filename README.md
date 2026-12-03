@@ -65,48 +65,43 @@ Location: Mansehra, Pakistan
 
 Thanks for visiting my profile!
 
-name: Advanced GitHub Statistics
+# 📊 GITHUB ANALYTICS
 
-# WHEN SHOULD THE WORKFLOW RUN?
-on:
-  # Automatically run every day at midnight UTC
-  schedule:
-    - cron: "0 0 * * *"
+\<p align="center">   \<img src="[https://img.shields.io/badge/GitHub%20Profile-AI%20Engineer-00D9A6?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub%20Profile-AI%20Engineer-00D9A6?style=for-the-badge\&logo=github\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Joined-July%2011%2C%202026-6366F1?style=for-the-badge&logo=calendar&logoColor=white](https://img.shields.io/badge/Joined-July%2011%2C%202026-6366F1?style=for-the-badge\&logo=calendar\&logoColor=white)" /> \</p>
 
-  # Also allow manual execution
-  workflow_dispatch:
+\<p align="center">   \<i>Tracking my journey in Artificial Intelligence, Open Source and Software Development.\</i> \</p>
 
-# PERMISSION TO SAVE GENERATED FILES
-permissions:
-  contents: write
+---
 
-jobs:
-  generate:
-    runs-on: ubuntu-latest
+### 🌟 GitHub Overview
 
-    steps:
-      # STEP 1: Open your repository
-      - name: Checkout Repository
-        uses: actions/checkout@v7
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=hassan-nawaz-ai&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=hassan-nawaz-ai\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github\&include_all_commits=true)" width="49%" />
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=hassan-nawaz-ai&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=hassan-nawaz-ai\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" width="49%" />
+\</p>
 
-      # STEP 2: Generate statistics
-      - name: Generate GitHub Profile Cards
-        uses: seijikohara/profile-cards-action@v0
-        with:
-          github-token: ${{ secrets.GITHUB_TOKEN }}
+### 🔥 Contribution Streak
 
-          # Your GitHub username
-          username: hassan-nawaz-ai
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=hassan-nawaz-ai&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9A6&fire=FF6B6B&currStreakLabel=00D9A6](https://streak-stats.demolab.com?user=hassan-nawaz-ai\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=00D9A6\&fire=FF6B6B\&currStreakLabel=00D9A6)" width="75%" /> \</p>
 
-          # Statistics to generate
-          cards: overview,lifetime,contributions,composition,rhythm,languages
+### 🏆 GitHub Achievements
 
-          # Save images inside assets folder
-          output-dir: assets
+\<p align="center">   \<img src="[https://github-profile-trophy.vercel.app/?username=hassan-nawaz-ai&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=2&column=4](https://github-profile-trophy.vercel.app/?username=hassan-nawaz-ai\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=8\&row=2\&column=4)" width="100%" /> \</p>
 
-          # Generate both themes
-          themes: light,dark
+### 📈 Contribution Activity
 
-          # Save generated images to GitHub
-          commit: true
+\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=hassan-nawaz-ai&bg_color=0D1117&color=00D9A6&line=6366F1&point=FFFFFF&area=true&hide_border=true&custom_title=Hassan%20Nawaz%20Contribution%20Graph](https://github-readme-activity-graph.vercel.app/graph?username=hassan-nawaz-ai\&bg_color=0D1117\&color=00D9A6\&line=6366F1\&point=FFFFFF\&area=true\&hide_border=true\&custom_title=Hassan%20Nawaz%20Contribution%20Graph)" width="100%" /> \</p>
+
+---
+
+### 👨‍💻 My Developer Journey
+
+\<p align="center">   \<img src="[https://img.shields.io/badge/Focus-Artificial%20Intelligence-00D9A6?style=flat-square](https://img.shields.io/badge/Focus-Artificial%20Intelligence-00D9A6?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Primary%20Language-Python-blue?style=flat-square&logo=python](https://img.shields.io/badge/Primary%20Language-Python-blue?style=flat-square\&logo=python)" />   \<img src="[https://img.shields.io/badge/Passion-Open%20Source-purple?style=flat-square&logo=github](https://img.shields.io/badge/Passion-Open%20Source-purple?style=flat-square\&logo=github)" /> \</p>
+
+\<p align="center">   \<b>Building • Learning • Innovating • Contributing\</b> \</p>
+
+\<p align="center">
+&#x20; \<i>Every commit is a step towards becoming a better AI Engineer. 🚀\</i>
+\</p>
+
 
