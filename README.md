@@ -14,10 +14,9 @@ I am passionate about Artificial Intelligence and enjoy building intelligent app
  BS Artificial Intelligence Student
 
  AI Engineer
-
+ Machine Learning
+ Deep Learning
  Currently Learning:
-- Machine Learning
-- Deep Learning
 - Generative AI
 - Agentic AI
 - PyTorch
