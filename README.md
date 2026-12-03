@@ -65,78 +65,109 @@ Location: Mansehra, Pakistan
 
 Thanks for visiting my profile!
 **
-# 📊 GITHUB ANALYTICS
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/GitHub%20Profile-AI%20Engineer-00D9A6?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub%20Profile-AI%20Engineer-00D9A6?style=for-the-badge\&logo=github\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Joined-July%2011%2C%202026-6366F1?style=for-the-badge&logo=calendar&logoColor=white](https://img.shields.io/badge/Joined-July%2011%2C%202026-6366F1?style=for-the-badge\&logo=calendar\&logoColor=white)" /> \</p>
+<!-- ============================= -->
+<!-- HASSAN NAWAZ - GITHUB DASHBOARD -->
+<!-- ============================= -->
 
-\<p align="center">   \<i>Tracking my journey in Artificial Intelligence, Open Source and Software Development.\</i> \</p>
+<h1 align="center">📊 GITHUB ANALYTICS</h1>
 
----
+<p align="center">
+  <img src="https://img.shields.io/badge/AI_ENGINEER-00D9A6?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JOINED-JULY_11_2026-6366F1?style=for-the-badge&logo=calendar"/>
+</p>
 
-### 🌟 GitHub Overview
+<p align="center">
+  <b>Building Intelligent Solutions for a Smarter Future 🚀</b>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=hassan-nawaz-ai&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=hassan-nawaz-ai\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github\&include_all_commits=true)" width="49%" />
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=hassan-nawaz-ai&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=hassan-nawaz-ai\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" width="49%" />
-\</p>
+<!-- PROFILE VISITORS -->
 
-### 🔥 Contribution Streak
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=hassan-nawaz-ai&label=PROFILE+VIEWS&color=00D9A6&style=for-the-badge"/>
+</p>
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=hassan-nawaz-ai&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9A6&fire=FF6B6B&currStreakLabel=00D9A6](https://streak-stats.demolab.com?user=hassan-nawaz-ai\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=00D9A6\&fire=FF6B6B\&currStreakLabel=00D9A6)" width="75%" /> \</p>
+<hr/>
 
-### 🏆 GitHub Achievements
+<!-- GITHUB OVERVIEW -->
 
-\<p align="center">   \<img src="[https://github-profile-trophy.vercel.app/?username=hassan-nawaz-ai&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=2&column=4](https://github-profile-trophy.vercel.app/?username=hassan-nawaz-ai\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=8\&row=2\&column=4)" width="100%" /> \</p>
+<h2 align="center">🌟 GitHub Performance Overview</h2>
 
-### 📈 Contribution Activity
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=hassan-nawaz-ai&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hassan-nawaz-ai&layout=donut&theme=tokyonight&hide_border=true&langs_count=8"/>
+</p>
 
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=hassan-nawaz-ai&bg_color=0D1117&color=00D9A6&line=6366F1&point=FFFFFF&area=true&hide_border=true&custom_title=Hassan%20Nawaz%20Contribution%20Graph](https://github-readme-activity-graph.vercel.app/graph?username=hassan-nawaz-ai\&bg_color=0D1117\&color=00D9A6\&line=6366F1\&point=FFFFFF\&area=true\&hide_border=true\&custom_title=Hassan%20Nawaz%20Contribution%20Graph)" width="100%" /> \</p>
+<!-- STREAK -->
 
----
+<h2 align="center">🔥 Contribution Streak</h2>
 
-### 👨‍💻 My Developer Journey
+<p align="center">
+  <img width="85%" src="https://streak-stats.demolab.com?user=hassan-nawaz-ai&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9A6&fire=FF6B6B&currStreakLabel=00D9A6"/>
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Focus-Artificial%20Intelligence-00D9A6?style=flat-square](https://img.shields.io/badge/Focus-Artificial%20Intelligence-00D9A6?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Primary%20Language-Python-blue?style=flat-square&logo=python](https://img.shields.io/badge/Primary%20Language-Python-blue?style=flat-square\&logo=python)" />   \<img src="[https://img.shields.io/badge/Passion-Open%20Source-purple?style=flat-square&logo=github](https://img.shields.io/badge/Passion-Open%20Source-purple?style=flat-square\&logo=github)" /> \</p>
+<!-- TROPHIES -->
 
-\<p align="center">   \<b>Building • Learning • Innovating • Contributing\</b> \</p>
+<h2 align="center">🏆 GitHub Achievements</h2>
 
-\<p align="center">
-&#x20; \<i>Every commit is a step towards becoming a better AI Engineer. 🚀\</i>
-\</p>
-**# 📊 GitHub Analytics Dashboard
+<p align="center">
+  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=hassan-nawaz-ai&theme=discord&no-frame=true&no-bg=true&margin-w=10&row=2&column=4"/>
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/AI_ENGINEER-00D9A6?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/AI_ENGINEER-00D9A6?style=for-the-badge\&logo=github\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/JOINED_JULY_11,\_2026-6366F1?style=for-the-badge&logo=calendar&logoColor=white](https://img.shields.io/badge/JOINED_JULY_11,_2026-6366F1?style=for-the-badge\&logo=calendar\&logoColor=white)" /> \</p>
+<!-- CONTRIBUTION GRAPH -->
 
-\<p align="center">   \*Building Intelligent Solutions | Learning | Innovating\* \</p>
+<h2 align="center">📈 Contribution Activity Graph</h2>
 
----
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=hassan-nawaz-ai&bg_color=0D1117&color=00D9A6&line=6366F1&point=FFFFFF&area=true&hide_border=true&custom_title=Hassan%20Nawaz%20Coding%20Activity"/>
+</p>
 
-## 🌟 GitHub Performance
+<!-- CONTRIBUTION CALENDAR -->
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=hassan-nawaz-ai&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=hassan-nawaz-ai\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" width="49%" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=hassan-nawaz-ai&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=hassan-nawaz-ai\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" width="49%" /> \</p>
+<h2 align="center">📅 Contribution Calendar</h2>
 
-## 🔥 Contribution Streak
+<p align="center">
+  <img width="100%" src="https://ghchart.rshah.org/00D9A6/hassan-nawaz-ai" alt="Hassan Nawaz Contribution Calendar"/>
+</p>
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=hassan-nawaz-ai&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9A6&fire=FF6B6B&currStreakLabel=00D9A6](https://streak-stats.demolab.com?user=hassan-nawaz-ai\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=00D9A6\&fire=FF6B6B\&currStreakLabel=00D9A6)" width="80%" /> \</p>
+<!-- FEATURED PROJECT -->
 
-## 🏆 GitHub Achievements
+<h2 align="center">🚀 Featured AI Project</h2>
 
-\<p align="center">   \<img src="[https://github-profile-trophy.vercel.app/?username=hassan-nawaz-ai&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=2&column=4](https://github-profile-trophy.vercel.app/?username=hassan-nawaz-ai\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=8\&row=2\&column=4)" width="100%" /> \</p>
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=hassan-nawaz-ai&repo=Heart-Disease-Prediction&theme=tokyonight&hide_border=true"/>
+</p>
 
-## 📈 Contribution Activity
+<!-- TECHNOLOGY -->
 
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=hassan-nawaz-ai&bg_color=0D1117&color=00D9A6&line=6366F1&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=hassan-nawaz-ai\&bg_color=0D1117\&color=00D9A6\&line=6366F1\&point=FFFFFF\&area=true\&hide_border=true)" width="100%" /> \</p>
+<h2 align="center">🤖 AI & Technology Stack</h2>
 
----
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,cpp,pytorch,tensorflow,opencv,sklearn,numpy,pandas,git,github,vscode"/>
+</p>
 
-## 🤖 AI Engineer Journey
+<!-- AI FOCUS -->
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/MACHINE_LEARNING-00D9A6?style=for-the-badge](https://img.shields.io/badge/MACHINE_LEARNING-00D9A6?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/DEEP_LEARNING-6366F1?style=for-the-badge](https://img.shields.io/badge/DEEP_LEARNING-6366F1?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/GENERATIVE_AI-8B5CF6?style=for-the-badge](https://img.shields.io/badge/GENERATIVE_AI-8B5CF6?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/AGENTIC_AI-FF6B6B?style=for-the-badge](https://img.shields.io/badge/AGENTIC_AI-FF6B6B?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" /> \</p>
+<h2 align="center">🧠 My AI Engineering Focus</h2>
 
-\<p align="center">   \*\*CODE • LEARN • BUILD • INNOVATE\*\* \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Machine_Learning-00D9A6?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Deep_Learning-6366F1?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Generative_AI-8B5CF6?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Agentic_AI-FF6B6B?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/RAG-007ACC?style=for-the-badge"/>
+</p>
 
-\<p align="center">
-&#x20; \*Every commit brings me one step closer to becoming a world-class AI Engineer. 🚀\*
-\</p>
+<hr/>
+
+<p align="center">
+  <b>✨ CODE • LEARN • BUILD • INNOVATE ✨</b>
+</p>
+
+<p align="center">
+  <i>Every day is an opportunity to build something intelligent.</i>
+</p>
+
+<h3 align="center">Thank You for Visiting My Profile! ❤️</h3>
 
 
