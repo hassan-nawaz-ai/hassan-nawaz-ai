@@ -56,6 +56,7 @@ Become a world-class AI Engineer and contribute to Open Source AI projects.
 
 
 
+
 <h2 align="center">📊 GITHUB ANALYTICS</h2>
 
 <p align="center">
@@ -69,16 +70,20 @@ Become a world-class AI Engineer and contribute to Open Source AI projects.
   <img src="https://streak-stats.demolab.com?user=hassan-nawaz-ai&theme=tokyonight&hide_border=true&date_format=M%20j%2C%20Y" width="70%" />
 </p>
 
+<p align="center">
+  <i>Consistency is the key to becoming a better AI Engineer! 🚀</i>
+</p>
+
 <h2 align="center">📅 GITHUB JOURNEY</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/GitHub_Journey-Started%2011%20July%202026-1f6feb?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/STARTED-11%20JULY%202026-1f6feb?style=for-the-badge&logo=github&logoColor=white" />
 </p>
-
 
 <p align="center">
-  <b>Growing Every Day in Artificial Intelligence 🚀</b>
+  <b>Every Day, One Step Closer to Becoming an AI Engineer! 🤖</b>
 </p>
+
 
 <h2 align="center">🌐 CONNECT WITH ME</h2>
 
